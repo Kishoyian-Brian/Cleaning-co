@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import Header from './componetes/Header';
 import Hero from './componetes/Hero';
 import Services from './componetes/Services';
